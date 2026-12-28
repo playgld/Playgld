@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1945766560911302" crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="New free browser instruments on the way from Give Live &amp; Die: the Five Beasts oscillator synths, Valhalla Loop station, Viking Check DJ rig, Die Amps, Viking G.L.D Rack and the Phantom DAW."
+    />
+    <meta property="og:title" content="What's Coming — New Free Browser Instruments | G.L.D" />
+    <meta
+      property="og:description"
+      content="New free browser instruments on the way from Give Live &amp; Die: the Five Beasts oscillator synths, Valhalla Loop station, Viking Check DJ rig, Die Amps, Viking G.L.D Rack and the Phantom DAW."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23070707'/%3E%3Cpath d='M58 4 22 56h22l-8 40 42-56H54z' fill='%23f5c542'/%3E%3C/svg%3E" />
+    <title>What's Coming — New Free Browser Instruments | G.L.D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --black: #060706;
+        --chassis: #101210;
+        --panel: #151715;
+        --panel-2: #1b1e1b;
+        --line: #2b302b;
+        --line-bright: #3d443d;
+        --green: #39ff6a;
+        --green-dim: #16b943;
+        --green-deep: #0a2e16;
+        --gold: #f5c542;
+        --gold-bright: #ffd968;
+        --gold-deep: #9a7414;
+        --text: #f2f4ef;
+        --muted: #adb6aa;
+        --faint: #8a9489;
+        --radius: 18px;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        background:
+          linear-gradient(rgba(57, 255, 106, 0.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(57, 255, 106, 0.025) 1px, transparent 1px),
+          var(--black);
+        background-size: 44px 44px;
+        color: var(--text);
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+      a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+
+      /* ---------- LED rail ---------- */
+      .led-rail { display: flex; justify-content: space-between; gap: 6px; padding: 16px 0 4px; }
+      .led {
+        width: 9px; height: 9px; flex: none; border-radius: 50%;
+        background: var(--green-deep);
+        box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.8);
+        animation: chase 2.4s ease-in-out infinite;
+        animation-delay: var(--d, 0s);
+      }
+      .led.gold { background: #3a2d08; animation-name: chase-gold; }
+      @keyframes chase {
+        0%, 100% { background: var(--green-deep); box-shadow: inset 0 0 2px rgba(0,0,0,.8); }
+        12% { background: var(--green); box-shadow: 0 0 10px rgba(57,255,106,.95), 0 0 3px rgba(57,255,106,1); }
+        30% { background: #123d1f; box-shadow: none; }
+      }
+      @keyframes chase-gold {
+        0%, 100% { background: #3a2d08; box-shadow: inset 0 0 2px rgba(0,0,0,.8); }
+        12% { background: var(--gold-bright); box-shadow: 0 0 10px rgba(245,197,66,.95), 0 0 3px rgba(245,197,66,1); }
+        30% { background: #4a3a0d; box-shadow: none; }
+      }
+
+      /* ---------- Site nav ---------- */
+      .site-nav {
+        display: flex; flex-wrap: wrap; align-items: center;
+        justify-content: space-between; gap: 8px 24px; padding: 18px 0 4px;
+      }
+      .brand {
+        display: inline-flex; align-items: center; gap: 12px; min-height: 44px;
+        color: var(--text); text-decoration: none;
+      }
+      .brand .bolt-badge {
+        flex: none; width: 44px; height: 44px; display: grid; place-items: center;
+        border: 1px solid var(--line-bright); border-radius: 11px;
+        background: linear-gradient(160deg, #1e221e, #0c0e0c 65%);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 8px 20px rgba(0,0,0,.5);
+      }
+      .brand .bolt-badge svg { width: 58%; height: 72%; filter: drop-shadow(0 0 7px rgba(245, 197, 66, 0.65)); }
+      .brand .brand-name {
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 30px; font-weight: 700; letter-spacing: 0.04em; line-height: 1;
+        color: var(--green); text-shadow: 0 0 16px rgba(57, 255, 106, 0.35);
+      }
+      .nav-links {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px;
+        margin: 0; padding: 0; list-style: none;
+      }
+      .nav-links a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 8px 13px; border-radius: 10px;
+        color: var(--muted); font-weight: 600; font-size: 16px; text-decoration: none;
+      }
+      .nav-links a:hover { color: var(--green); background: rgba(57, 255, 106, 0.07); }
+      .nav-links a[aria-current="page"] { color: var(--gold); }
+      .nav-links a.nav-play {
+        margin-left: 6px; padding-inline: 20px; border: 1px solid #ffe08a;
+        background: linear-gradient(180deg, var(--gold-bright), var(--gold) 55%, #d9a51f);
+        color: #171203;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 21px; font-weight: 700; letter-spacing: 0.12em;
+        box-shadow: 0 4px 0 var(--gold-deep), inset 0 1px 0 rgba(255,255,255,.65);
+      }
+      .nav-links a.nav-play:hover {
+        color: #171203;
+        background: linear-gradient(180deg, #ffe08a, var(--gold-bright) 55%, var(--gold));
+      }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: clamp(40px, 6.5vw, 76px) 0 clamp(30px, 5vw, 48px); }
+      h1 {
+        margin: 0;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-weight: 700; line-height: 0.95; letter-spacing: 0.01em;
+      }
+      h1 .main { display: block; font-size: clamp(58px, 9.5vw, 104px); }
+      h1 .main .green {
+        color: var(--green);
+        text-shadow: 0 0 22px rgba(57, 255, 106, 0.38), 0 0 3px rgba(57, 255, 106, 0.6);
+      }
+      h1 .sub {
+        display: block; margin-top: 12px;
+        font-size: clamp(26px, 4.2vw, 42px); font-weight: 600;
+        letter-spacing: 0.05em; text-transform: uppercase; color: var(--gold);
+      }
+      .lede { margin: 24px 0 0; max-width: 45rem; font-size: 19px; color: var(--muted); }
+      .lede strong { color: var(--text); font-weight: 600; }
+
+      /* ---------- Status tags ---------- */
+      .legend {
+        display: flex; flex-wrap: wrap; gap: 10px 28px;
+        margin: 30px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line);
+        list-style: none;
+      }
+      .legend li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--faint); }
+      .tag {
+        display: inline-flex; align-items: center; gap: 8px; flex: none;
+        padding: 5px 14px 5px 11px; border-radius: 999px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 18px; font-weight: 700; letter-spacing: 0.1em;
+        text-transform: uppercase; line-height: 1.25; white-space: nowrap;
+      }
+      .tag::before { content: ""; width: 8px; height: 8px; flex: none; border-radius: 50%; }
+      .tag.first {
+        color: #04150a; border: 1px solid var(--green);
+        background: linear-gradient(180deg, #6dffa0, var(--green) 60%, #1ed85a);
+        box-shadow: 0 0 18px rgba(57,255,106,.35);
+      }
+      .tag.first::before { background: #04150a; }
+      .tag.coming {
+        color: var(--gold-bright); border: 1.5px solid var(--gold-deep);
+        background: rgba(245, 197, 66, 0.09);
+      }
+      .tag.coming::before {
+        background: var(--gold); box-shadow: 0 0 9px rgba(245,197,66,.95);
+        animation: breathe 2.4s ease-in-out infinite;
+      }
+      .tag.forge {
+        color: var(--muted); border: 1.5px solid var(--line-bright);
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .tag.forge::before { background: #b9822e; box-shadow: 0 0 7px rgba(245,197,66,.45); }
+      @keyframes breathe { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+
+      /* ---------- Roadmap cards ---------- */
+      .roadmap {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px; margin: 0; padding: 0 0 clamp(48px, 7vw, 72px); list-style: none;
+      }
+      .card {
+        display: flex; flex-direction: column; min-width: 0;
+        border: 1px solid var(--line); border-radius: 22px;
+        background: linear-gradient(170deg, var(--panel-2), var(--panel) 55%);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 18px 36px rgba(0,0,0,.42);
+        padding: clamp(22px, 3.5vw, 30px);
+      }
+      .card.wide { grid-column: 1 / -1; }
+      .card.hero-card {
+        border-color: #2c5c3a;
+        background: linear-gradient(165deg, #1a241c, var(--chassis) 60%);
+      }
+      .card-top {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 14px; margin-bottom: 18px;
+      }
+      .door-no {
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13px; font-weight: 700; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--faint);
+      }
+      .card h2 {
+        margin: 0 0 7px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: clamp(32px, 4vw, 42px); font-weight: 700;
+        letter-spacing: 0.02em; line-height: 1.02;
+      }
+      .card h2 .green { color: var(--green); text-shadow: 0 0 16px rgba(57,255,106,.35); }
+      .card h2 .gold { color: var(--gold); }
+      .card .desc { margin: 0; font-size: 17.5px; color: var(--muted); max-width: 38rem; }
+      .card .desc strong { color: var(--text); font-weight: 600; }
+
+      .viz {
+        margin-top: 22px; border: 1px solid #000; border-radius: 14px;
+        background: linear-gradient(170deg, #141714, #0a0c0a 70%);
+        box-shadow: inset 0 2px 12px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.05);
+        padding: 18px 20px;
+      }
+      .viz svg { display: block; width: 100%; height: auto; }
+
+      /* G.L.D featured card */
+      .split {
+        display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+        gap: clamp(24px, 4.5vw, 52px); align-items: center;
+      }
+      .split > * { min-width: 0; }
+      .split .viz { margin-top: 0; }
+      .spec-line {
+        margin: 16px 0 0;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13.5px; font-weight: 700; letter-spacing: 0.1em;
+        color: var(--green); text-shadow: 0 0 8px rgba(57,255,106,.55);
+      }
+      .play-btn {
+        display: inline-flex; align-items: center; gap: 12px;
+        min-height: 60px; margin-top: 24px; padding: 12px 36px 12px 28px;
+        border-radius: 13px; border: 1px solid #ffe08a;
+        background: linear-gradient(180deg, var(--gold-bright), var(--gold) 55%, #d9a51f);
+        color: #171203;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 29px; font-weight: 700; letter-spacing: 0.13em; line-height: 1;
+        text-decoration: none;
+        box-shadow: 0 6px 0 var(--gold-deep), 0 14px 30px rgba(245, 197, 66, 0.2), inset 0 1px 0 rgba(255,255,255,.65);
+        transition: transform 0.08s ease, box-shadow 0.08s ease;
+      }
+      .play-btn svg { width: 20px; height: 24px; flex: none; }
+      .play-btn:hover { background: linear-gradient(180deg, #ffe08a, var(--gold-bright) 55%, var(--gold)); }
+      .play-btn:active {
+        transform: translateY(4px);
+        box-shadow: 0 2px 0 var(--gold-deep), 0 8px 18px rgba(245, 197, 66, 0.18), inset 0 1px 0 rgba(255,255,255,.65);
+      }
+
+      .lcd {
+        overflow: hidden; border: 1px solid #000; border-radius: 9px;
+        background: linear-gradient(180deg, #07240f, #04170a);
+        box-shadow: inset 0 2px 10px rgba(0,0,0,.85), inset 0 0 24px rgba(57,255,106,.08);
+        padding: 10px 14px; margin-bottom: 14px;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        color: var(--green); text-shadow: 0 0 8px rgba(57,255,106,.7);
+        font-size: 15px; font-weight: 700; letter-spacing: 0.1em; white-space: nowrap;
+      }
+      .pads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+      .pad {
+        position: relative; aspect-ratio: 1.25; border-radius: 9px; border: 1px solid #000;
+        background: linear-gradient(165deg, #2b2f2b, #1a1d1a 60%, #141614);
+        box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.1);
+      }
+      .pad::before {
+        content: ""; position: absolute; top: 7px; left: 50%;
+        width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%;
+        background: var(--green-deep);
+      }
+      .pad.lit-green {
+        background: linear-gradient(165deg, #175c2c, #0d3d1d 60%, #092b14);
+        animation: pad-glow 2.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+      }
+      .pad.lit-green::before { background: var(--green); box-shadow: 0 0 9px rgba(57,255,106,1); }
+      .pad.lit-gold {
+        background: linear-gradient(165deg, #6e5410, #4a3808 60%, #332606);
+        animation: pad-glow-gold 2.4s ease-in-out infinite; animation-delay: var(--d, 0s);
+      }
+      .pad.lit-gold::before { background: var(--gold-bright); box-shadow: 0 0 9px rgba(245,197,66,1); }
+      @keyframes pad-glow {
+        0%, 100% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.12), 0 0 6px rgba(57,255,106,.18); }
+        14% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.2), 0 0 20px rgba(57,255,106,.55); }
+        38% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.12), 0 0 6px rgba(57,255,106,.18); }
+      }
+      @keyframes pad-glow-gold {
+        0%, 100% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.12), 0 0 6px rgba(245,197,66,.18); }
+        14% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.2), 0 0 20px rgba(245,197,66,.55); }
+        38% { box-shadow: 0 4px 0 #060706, inset 0 1px 0 rgba(255,255,255,.12), 0 0 6px rgba(245,197,66,.18); }
+      }
+
+      /* The Five Beasts */
+      .beasts {
+        display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px; margin: 24px 0 0; padding: 0; list-style: none;
+      }
+      .beast {
+        min-width: 0; border: 1px solid #000; border-radius: 14px;
+        background: linear-gradient(170deg, #141714, #0a0c0a 70%);
+        box-shadow: inset 0 2px 12px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.05);
+        padding: 16px 14px 14px; text-align: center;
+      }
+      .beast svg { display: block; width: 100%; height: 44px; }
+      .beast h3 {
+        margin: 12px 0 1px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 23px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.1;
+      }
+      .beast p {
+        margin: 0; font-size: 12.5px; font-weight: 600;
+        letter-spacing: 0.13em; text-transform: uppercase; color: var(--faint);
+      }
+
+      /* ---------- Closing ---------- */
+      .closing {
+        border: 1px solid var(--line-bright); border-radius: 22px;
+        background: linear-gradient(165deg, #1a1e1a, var(--chassis) 55%);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 24px 48px rgba(0,0,0,.5);
+        padding: clamp(28px, 4.5vw, 44px);
+      }
+      .closing .bolt-line { display: flex; gap: 18px; align-items: flex-start; }
+      .closing .bolt-line svg {
+        flex: none; width: 30px; height: 46px; margin-top: 4px;
+        filter: drop-shadow(0 0 7px rgba(245,197,66,.6));
+      }
+      .closing p.more {
+        margin: 0;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: clamp(30px, 4.2vw, 42px); font-weight: 600;
+        line-height: 1.15; letter-spacing: 0.02em;
+      }
+      .closing p.more .green { color: var(--green); }
+      .closing-grid {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px clamp(24px, 4vw, 48px); margin-top: 30px;
+        padding-top: 28px; border-top: 1px solid var(--line);
+      }
+      .closing-grid h2 {
+        margin: 0 0 6px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 27px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.12;
+      }
+      .closing-grid p { margin: 0; color: var(--muted); font-size: 16px; max-width: 26rem; }
+      .alerts-dot {
+        display: inline-block; width: 9px; height: 9px; margin-right: 9px;
+        border-radius: 50%; background: var(--gold);
+        box-shadow: 0 0 9px rgba(245,197,66,.9);
+        animation: breathe 2.4s ease-in-out infinite; vertical-align: 2px;
+      }
+      .comment-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        min-height: 56px; margin-top: 18px; padding: 12px 28px;
+        border-radius: 12px; border: 1.5px solid var(--gold-deep);
+        background: rgba(245, 197, 66, 0.07); color: var(--gold);
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 24px; font-weight: 700; letter-spacing: 0.08em;
+        text-transform: uppercase; text-decoration: none;
+        box-shadow: 0 0 18px rgba(245,197,66,.1), inset 0 0 14px rgba(245,197,66,.05);
+        transition: background 0.12s ease, box-shadow 0.12s ease;
+      }
+      .comment-btn:hover {
+        background: rgba(245, 197, 66, 0.14);
+        box-shadow: 0 0 26px rgba(245,197,66,.22), inset 0 0 14px rgba(245,197,66,.09);
+      }
+      .comment-btn svg { width: 21px; height: 21px; flex: none; }
+
+      /* ---------- Footer ---------- */
+      footer { padding: clamp(44px, 6.5vw, 68px) 0 40px; }
+      .foot-line {
+        display: flex; flex-wrap: wrap; align-items: center;
+        justify-content: space-between; gap: 6px 24px;
+        padding-top: 18px; border-top: 1px solid var(--line);
+        color: var(--faint); font-size: 15px;
+      }
+      .foot-line .free { color: var(--muted); font-weight: 600; padding: 10px 0; }
+      .foot-line .free .green { color: var(--green); }
+      .foot-links {
+        display: flex; flex-wrap: wrap; gap: 2px 4px;
+        margin: 0; padding: 0; list-style: none;
+      }
+      .foot-links a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 8px 11px; border-radius: 9px;
+        color: var(--muted); font-weight: 600; text-decoration: none;
+      }
+      .foot-links a:hover { color: var(--green); background: rgba(57, 255, 106, 0.07); }
+
+      /* ---------- Small screens ---------- */
+      @media (max-width: 900px) {
+        .beasts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .beast:nth-child(4) { grid-column: 1 / 2; }
+      }
+      @media (max-width: 760px) {
+        .roadmap { grid-template-columns: minmax(0, 1fr); }
+        .split { grid-template-columns: minmax(0, 1fr); }
+        .closing-grid { grid-template-columns: minmax(0, 1fr); }
+      }
+      @media (max-width: 640px) {
+        .wrap { width: calc(100% - 32px); }
+        .led-rail .led:nth-child(even) { display: none; }
+        .site-nav { gap: 4px 16px; }
+        .nav-links a { padding-inline: 10px; }
+        h1 .sub { letter-spacing: 0.03em; }
+        .beasts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .beast:nth-child(4) { grid-column: auto; }
+        .beast:last-child { grid-column: 1 / -1; }
+        .play-btn { width: 100%; justify-content: center; padding-inline: 24px; }
+        .comment-btn { width: 100%; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .led, .pad, .tag.coming::before, .alerts-dot { animation: none; }
+        .led { background: #14532a; }
+        .led.gold { background: #5a460e; }
+        .play-btn, .comment-btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="led-rail" aria-hidden="true">
+        <span class="led" style="--d:0s"></span>
+        <span class="led" style="--d:.1s"></span>
+        <span class="led" style="--d:.2s"></span>
+        <span class="led" style="--d:.3s"></span>
+        <span class="led gold" style="--d:.4s"></span>
+        <span class="led" style="--d:.5s"></span>
+        <span class="led" style="--d:.6s"></span>
+        <span class="led" style="--d:.7s"></span>
+        <span class="led" style="--d:.8s"></span>
+        <span class="led gold" style="--d:.9s"></span>
+        <span class="led" style="--d:1s"></span>
+        <span class="led" style="--d:1.1s"></span>
+        <span class="led" style="--d:1.2s"></span>
+        <span class="led" style="--d:1.3s"></span>
+        <span class="led gold" style="--d:1.4s"></span>
+        <span class="led" style="--d:1.5s"></span>
+        <span class="led" style="--d:1.6s"></span>
+        <span class="led" style="--d:1.7s"></span>
+        <span class="led" style="--d:1.8s"></span>
+        <span class="led gold" style="--d:1.9s"></span>
+        <span class="led" style="--d:2s"></span>
+        <span class="led" style="--d:2.1s"></span>
+        <span class="led" style="--d:2.2s"></span>
+        <span class="led" style="--d:2.3s"></span>
+      </div>
+
+      <header class="site-nav">
+        <a class="brand" href="index.html" aria-label="G.L.D home">
+          <span class="bolt-badge" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none">
+              <path d="M58 2 20 57h23l-9 41 44-58H54z" fill="#f5c542" stroke="#39ff6a" stroke-width="3" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-name">G.L.D</span>
+        </a>
+        <nav aria-label="Site">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="beat-tips.html">Beat Tips</a></li>
+            <li><a href="kits.html">Kits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="updates.html" aria-current="page">Updates</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">Support</a></li>
+            <li><a class="nav-play" href="play.html">PLAY</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <div class="hero">
+          <h1>
+            <span class="main">What&rsquo;s <span class="green">Coming</span></span>
+            <span class="sub">— G.L.D is just the first door</span>
+          </h1>
+          <p class="lede">
+            The beat maker opens first, and it does not open alone for long.
+            <strong>Six more doors</strong> are lined up behind it — beasts,
+            loops, decks, amps, cables, and the studio that holds them all.
+          </p>
+          <ul class="legend" aria-label="What the status tags mean">
+            <li><span class="tag first">First out</span> playable now</li>
+            <li><span class="tag coming">Coming</span> next through the door</li>
+            <li><span class="tag forge">In the forge</span> still being hammered into shape</li>
+          </ul>
+        </div>
+
+        <ol class="roadmap">
+          <!-- 1 · G.L.D -->
+          <li class="card wide hero-card">
+            <div class="card-top">
+              <span class="door-no">Door 01</span>
+              <span class="tag first">First out</span>
+            </div>
+            <div class="split">
+              <div>
+                <h2><span class="green">G.L.D</span> — Give Live &amp; Die</h2>
+                <p class="desc">The MPC beat maker, <strong>free to play now</strong> — right in your browser, no sign-in, nothing to install.</p>
+                <p class="spec-line">6 MPCs · 16 PADS EACH · 30 KITS · 480 SOUNDS</p>
+                <a class="play-btn" href="play.html">
+                  <svg viewBox="0 0 24 28" fill="currentColor" aria-hidden="true">
+                    <path d="M2 2.5v23c0 1.2 1.3 2 2.4 1.4l17.5-11.5c1-.7 1-2.1 0-2.8L4.4 1.1C3.3.5 2 1.3 2 2.5z" />
+                  </svg>
+                  PLAY G.L.D
+                </a>
+              </div>
+              <div class="viz" aria-hidden="true">
+                <div class="lcd">480 SOUNDS · READY</div>
+                <div class="pads">
+                  <span class="pad lit-green" style="--d:0s"></span>
+                  <span class="pad"></span>
+                  <span class="pad"></span>
+                  <span class="pad lit-gold" style="--d:.6s"></span>
+                  <span class="pad"></span>
+                  <span class="pad lit-green" style="--d:.3s"></span>
+                  <span class="pad"></span>
+                  <span class="pad"></span>
+                  <span class="pad"></span>
+                  <span class="pad"></span>
+                  <span class="pad lit-green" style="--d:.9s"></span>
+                  <span class="pad"></span>
+                  <span class="pad lit-gold" style="--d:1.2s"></span>
+                  <span class="pad"></span>
+                  <span class="pad lit-green" style="--d:1.5s"></span>
+                  <span class="pad lit-green" style="--d:1.8s"></span>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2 · The Five Beasts -->
+          <li class="card wide">
+            <div class="card-top">
+              <span class="door-no">Door 02</span>
+              <span class="tag coming">Coming</span>
+            </div>
+            <h2>The Five <span class="green">Beasts</span></h2>
+            <p class="desc">Five <strong>10-oscillator instruments</strong> with sequencers and effects bays — one beast for each waveform.</p>
+            <ul class="beasts">
+              <li class="beast">
+                <svg viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                  <path d="M4 36V8h22v28h22V8h22v28h22V8h24" stroke="#39ff6a" stroke-width="3" stroke-linejoin="round" />
+                </svg>
+                <h3>Ocobeast</h3>
+                <p>Square wave</p>
+              </li>
+              <li class="beast">
+                <svg viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                  <path d="M4 36 18 8l15 28 15-28 15 28 15-28 15 28 14-28 9 18" stroke="#f5c542" stroke-width="3" stroke-linejoin="round" />
+                </svg>
+                <h3>Otobeast</h3>
+                <p>Triangle</p>
+              </li>
+              <li class="beast">
+                <svg viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                  <path d="M4 36 30 8v28L58 8v28L86 8v28l30-28" stroke="#39ff6a" stroke-width="3" stroke-linejoin="round" />
+                </svg>
+                <h3>Osobeast</h3>
+                <p>Sawtooth</p>
+              </li>
+              <li class="beast">
+                <svg viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                  <path d="M4 22c10-18 18-18 28 0s18 18 28 0 18-18 28 0 16 16 28 2" stroke="#f5c542" stroke-width="3" stroke-linecap="round" />
+                </svg>
+                <h3>Oinbeast</h3>
+                <p>Sine</p>
+              </li>
+              <li class="beast">
+                <svg viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                  <path d="M4 26l6-14 5 24 6-30 5 18 6-10 5 22 6-28 5 16 6-8 5 20 6-30 5 24 6-16 5 10 6-18 5 22 6-12 7 6" stroke="#39ff6a" stroke-width="2.5" stroke-linejoin="round" />
+                </svg>
+                <h3>Onobeast</h3>
+                <p>White noise</p>
+              </li>
+            </ul>
+          </li>
+
+          <!-- 3 · Valhalla Loop -->
+          <li class="card">
+            <div class="card-top">
+              <span class="door-no">Door 03</span>
+              <span class="tag coming">Coming</span>
+            </div>
+            <h2><span class="gold">Valhalla</span> Loop</h2>
+            <p class="desc">A <strong>10-pedal loop station</strong> with 4 layers per pedal, pitch pads, and tape speed.</p>
+            <div class="viz" aria-hidden="true">
+              <svg viewBox="0 0 420 150" fill="none">
+                <g stroke="#2b302b" stroke-width="2">
+                  <path d="M30 38h360M30 112h360" />
+                </g>
+                <g fill="#1b1e1b" stroke="#3d443d" stroke-width="2">
+                  <circle cx="52" cy="38" r="21" /><circle cx="131" cy="38" r="21" />
+                  <circle cx="210" cy="38" r="21" /><circle cx="289" cy="38" r="21" />
+                  <circle cx="368" cy="38" r="21" />
+                  <circle cx="52" cy="112" r="21" /><circle cx="131" cy="112" r="21" />
+                  <circle cx="210" cy="112" r="21" /><circle cx="289" cy="112" r="21" />
+                  <circle cx="368" cy="112" r="21" />
+                </g>
+                <g fill="none" stroke-width="2.5">
+                  <circle cx="52" cy="38" r="13" stroke="#39ff6a" />
+                  <circle cx="210" cy="38" r="13" stroke="#f5c542" />
+                  <circle cx="368" cy="38" r="13" stroke="#39ff6a" />
+                  <circle cx="131" cy="112" r="13" stroke="#39ff6a" />
+                  <circle cx="289" cy="112" r="13" stroke="#f5c542" />
+                </g>
+                <g fill="#39ff6a">
+                  <circle cx="52" cy="38" r="4" /><circle cx="368" cy="38" r="4" /><circle cx="131" cy="112" r="4" />
+                </g>
+                <g fill="#f5c542">
+                  <circle cx="210" cy="38" r="4" /><circle cx="289" cy="112" r="4" />
+                </g>
+                <g fill="#2b302b">
+                  <circle cx="131" cy="38" r="4" /><circle cx="289" cy="38" r="4" />
+                  <circle cx="52" cy="112" r="4" /><circle cx="210" cy="112" r="4" /><circle cx="368" cy="112" r="4" />
+                </g>
+              </svg>
+            </div>
+          </li>
+
+          <!-- 4 · Viking Check -->
+          <li class="card">
+            <div class="card-top">
+              <span class="door-no">Door 04</span>
+              <span class="tag coming">Coming</span>
+            </div>
+            <h2><span class="gold">Viking</span> Check</h2>
+            <p class="desc">A <strong>four-deck DJ rig</strong> with mixer, effects chamber, and sampler.</p>
+            <div class="viz" aria-hidden="true">
+              <svg viewBox="0 0 420 150" fill="none">
+                <g fill="#141614" stroke="#3d443d" stroke-width="2">
+                  <circle cx="58" cy="75" r="50" /><circle cx="150" cy="75" r="50" />
+                  <circle cx="270" cy="75" r="50" /><circle cx="362" cy="75" r="50" />
+                </g>
+                <g fill="none" stroke="#232723" stroke-width="2">
+                  <circle cx="58" cy="75" r="40" /><circle cx="58" cy="75" r="30" />
+                  <circle cx="150" cy="75" r="40" /><circle cx="150" cy="75" r="30" />
+                  <circle cx="270" cy="75" r="40" /><circle cx="270" cy="75" r="30" />
+                  <circle cx="362" cy="75" r="40" /><circle cx="362" cy="75" r="30" />
+                </g>
+                <circle cx="58" cy="75" r="15" fill="#0d3d1d" stroke="#39ff6a" stroke-width="2" />
+                <circle cx="150" cy="75" r="15" fill="#4a3808" stroke="#f5c542" stroke-width="2" />
+                <circle cx="270" cy="75" r="15" fill="#4a3808" stroke="#f5c542" stroke-width="2" />
+                <circle cx="362" cy="75" r="15" fill="#0d3d1d" stroke="#39ff6a" stroke-width="2" />
+                <g stroke-linecap="round" stroke-width="3">
+                  <path d="M58 75 88 45" stroke="#39ff6a" />
+                  <path d="M150 75 128 38" stroke="#f5c542" />
+                  <path d="M270 75 304 92" stroke="#f5c542" />
+                  <path d="M362 75 340 112" stroke="#39ff6a" />
+                </g>
+                <rect x="200" y="30" width="20" height="90" rx="5" fill="#101210" stroke="#2b302b" stroke-width="2" />
+                <path d="M210 40v70" stroke="#2b302b" stroke-width="3" stroke-linecap="round" />
+                <rect x="202" y="62" width="16" height="8" rx="3" fill="#f5c542" />
+              </svg>
+            </div>
+          </li>
+
+          <!-- 5 · Die Amps -->
+          <li class="card">
+            <div class="card-top">
+              <span class="door-no">Door 05</span>
+              <span class="tag forge">In the forge</span>
+            </div>
+            <h2><span class="green">Die</span> Amps</h2>
+            <p class="desc"><strong>20 guitar amp heads</strong> in one rig — Die 1 through Die 20.</p>
+            <div class="viz" aria-hidden="true">
+              <svg viewBox="0 0 420 150" fill="none">
+                <rect x="26" y="14" width="368" height="122" rx="10" fill="#141614" stroke="#3d443d" stroke-width="2" />
+                <rect x="26" y="14" width="368" height="40" rx="10" fill="#1b1e1b" />
+                <path d="M26 54h368" stroke="#2b302b" stroke-width="2" />
+                <circle cx="52" cy="34" r="5" fill="#39ff6a" />
+                <path d="M70 24l-8 12h6l-3 9 11-13h-6l3-8z" fill="#f5c542" />
+                <g fill="#101210" stroke="#3d443d" stroke-width="2">
+                  <circle cx="140" cy="34" r="11" /><circle cx="184" cy="34" r="11" />
+                  <circle cx="228" cy="34" r="11" /><circle cx="272" cy="34" r="11" />
+                  <circle cx="316" cy="34" r="11" /><circle cx="360" cy="34" r="11" />
+                </g>
+                <g stroke-linecap="round" stroke-width="3">
+                  <path d="M140 34l-5-7" stroke="#f5c542" /><path d="M184 34v-9" stroke="#f5c542" />
+                  <path d="M228 34l6-6" stroke="#39ff6a" /><path d="M272 34l-7-4" stroke="#f5c542" />
+                  <path d="M316 34l4-8" stroke="#39ff6a" /><path d="M360 34l8-3" stroke="#f5c542" />
+                </g>
+                <g stroke="#232723" stroke-width="3">
+                  <path d="M44 72h332M44 86h332M44 100h332M44 114h332" />
+                </g>
+                <g stroke="#1d201d" stroke-width="3">
+                  <path d="M70 64v62M110 64v62M150 64v62M190 64v62M230 64v62M270 64v62M310 64v62M350 64v62" />
+                </g>
+              </svg>
+            </div>
+          </li>
+
+          <!-- 6 · Viking G.L.D Rack -->
+          <li class="card">
+            <div class="card-top">
+              <span class="door-no">Door 06</span>
+              <span class="tag forge">In the forge</span>
+            </div>
+            <h2><span class="gold">Viking</span> G.L.D Rack</h2>
+            <p class="desc">A Eurorack-style <strong>modular synth</strong> with real patch cables.</p>
+            <div class="viz" aria-hidden="true">
+              <svg viewBox="0 0 420 150" fill="none">
+                <g fill="#141614" stroke="#2b302b" stroke-width="2">
+                  <rect x="18" y="12" width="86" height="126" rx="6" />
+                  <rect x="112" y="12" width="86" height="126" rx="6" />
+                  <rect x="206" y="12" width="86" height="126" rx="6" />
+                  <rect x="300" y="12" width="102" height="126" rx="6" />
+                </g>
+                <g fill="#101210" stroke="#3d443d" stroke-width="2">
+                  <circle cx="61" cy="42" r="14" /><circle cx="155" cy="42" r="14" />
+                  <circle cx="249" cy="42" r="14" /><circle cx="351" cy="42" r="14" />
+                </g>
+                <g stroke-linecap="round" stroke-width="3">
+                  <path d="M61 42l7-8" stroke="#39ff6a" /><path d="M155 42v-11" stroke="#f5c542" />
+                  <path d="M249 42l-8-6" stroke="#39ff6a" /><path d="M351 42l5-9" stroke="#f5c542" />
+                </g>
+                <g fill="#060706" stroke="#3d443d" stroke-width="2">
+                  <circle cx="40" cy="82" r="6" /><circle cx="82" cy="82" r="6" />
+                  <circle cx="134" cy="82" r="6" /><circle cx="176" cy="82" r="6" />
+                  <circle cx="228" cy="82" r="6" /><circle cx="270" cy="82" r="6" />
+                  <circle cx="326" cy="82" r="6" /><circle cx="376" cy="82" r="6" />
+                  <circle cx="40" cy="118" r="6" /><circle cx="82" cy="118" r="6" />
+                  <circle cx="134" cy="118" r="6" /><circle cx="176" cy="118" r="6" />
+                  <circle cx="228" cy="118" r="6" /><circle cx="270" cy="118" r="6" />
+                  <circle cx="326" cy="118" r="6" /><circle cx="376" cy="118" r="6" />
+                </g>
+                <path d="M82 82c34 52 96 58 146 36" stroke="#39ff6a" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M176 82c40-6 62 44 94 36" stroke="#f5c542" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M40 118c70 26 210 24 286-36" stroke="#16b943" stroke-width="3.5" stroke-linecap="round" />
+                <g fill="#39ff6a"><circle cx="82" cy="82" r="4" /><circle cx="228" cy="118" r="4" /></g>
+                <g fill="#f5c542"><circle cx="176" cy="82" r="4" /><circle cx="270" cy="118" r="4" /></g>
+              </svg>
+            </div>
+          </li>
+
+          <!-- 7 · Phantom -->
+          <li class="card wide">
+            <div class="card-top">
+              <span class="door-no">Door 07</span>
+              <span class="tag forge">In the forge</span>
+            </div>
+            <div class="split">
+              <div>
+                <h2><span class="green">Phantom</span></h2>
+                <p class="desc">The <strong>full DAW</strong> that hosts them all — every instrument above, in one studio.</p>
+              </div>
+              <div class="viz" aria-hidden="true">
+                <svg viewBox="0 0 460 170" fill="none">
+                  <path d="M14 18h432" stroke="#2b302b" stroke-width="2" />
+                  <g stroke="#2b302b" stroke-width="2">
+                    <path d="M14 12v12M86 12v12M158 12v12M230 12v12M302 12v12M374 12v12M446 12v12" />
+                  </g>
+                  <g fill="#111311" stroke="#232723" stroke-width="1.5">
+                    <rect x="14" y="32" width="432" height="28" rx="5" />
+                    <rect x="14" y="68" width="432" height="28" rx="5" />
+                    <rect x="14" y="104" width="432" height="28" rx="5" />
+                    <rect x="14" y="140" width="432" height="24" rx="5" />
+                  </g>
+                  <rect x="20" y="36" width="132" height="20" rx="4" fill="#0d3d1d" stroke="#16b943" stroke-width="1.5" />
+                  <rect x="236" y="36" width="132" height="20" rx="4" fill="#0d3d1d" stroke="#16b943" stroke-width="1.5" />
+                  <rect x="92" y="72" width="204" height="20" rx="4" fill="#4a3808" stroke="#9a7414" stroke-width="1.5" />
+                  <rect x="380" y="72" width="60" height="20" rx="4" fill="#4a3808" stroke="#9a7414" stroke-width="1.5" />
+                  <rect x="20" y="108" width="60" height="20" rx="4" fill="#0d3d1d" stroke="#16b943" stroke-width="1.5" />
+                  <rect x="164" y="108" width="132" height="20" rx="4" fill="#0d3d1d" stroke="#16b943" stroke-width="1.5" />
+                  <rect x="308" y="144" width="132" height="16" rx="4" fill="#4a3808" stroke="#9a7414" stroke-width="1.5" />
+                  <g stroke="#39ff6a" stroke-width="2" stroke-linecap="round">
+                    <path d="M32 46v-4M46 50v-8M60 48v-6M74 52v-12M88 47v-5M102 51v-10M116 48v-6M130 50v-8" />
+                    <path d="M176 118v-5M192 122v-10M208 119v-7M224 123v-12M240 118v-5M256 121v-9" />
+                  </g>
+                  <g stroke="#f5c542" stroke-width="2" stroke-linecap="round">
+                    <path d="M106 84v-6M124 88v-12M142 85v-8M160 89v-14M178 84v-6M196 88v-11M214 85v-7M232 88v-10M250 84v-6" />
+                  </g>
+                  <path d="M230 8v158" stroke="#f5c542" stroke-width="2.5" />
+                  <path d="M222 8h16l-8 10z" fill="#f5c542" />
+                </svg>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <section class="closing" aria-label="More to come">
+          <div class="bolt-line">
+            <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M58 2 20 57h23l-9 41 44-58H54z" fill="#f5c542" stroke="#39ff6a" stroke-width="3" stroke-linejoin="round" />
+            </svg>
+            <p class="more">More to come — <span class="green">stick around.</span></p>
+          </div>
+          <div class="closing-grid">
+            <div>
+              <h2><span class="alerts-dot" aria-hidden="true"></span>Get update alerts</h2>
+              <p>Email signup opens at launch — one short note when a new instrument drops, nothing else.</p>
+            </div>
+            <div>
+              <h2>Talk to us</h2>
+              <p>Which door do you want opened next? Leave a comment on the support page — every message gets read.</p>
+              <a class="comment-btn" href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" />
+                </svg>
+                Leave a comment
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="foot-line">
+          <span class="free"><span class="green">G.L.D</span> is free to play.</span>
+          <nav aria-label="Footer">
+            <ul class="foot-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="play.html">Play</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="guide.html">Guide</a></li>
+            <li><a href="beat-tips.html">Beat Tips</a></li>
+            <li><a href="kits.html">Kits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+              <li><a href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">Support</a></li>
+            </ul>
+          </nav>
+        </div>
+      </footer>
+    </div>
+  <nav aria-label="Site" style="text-align:center;padding:18px 10px;font-family:sans-serif;font-size:14px;background:#070707;border-top:1px solid #2a2a2a;line-height:2">
+<a href="index.html" style="color:#39ff14;margin:0 10px">Home</a>
+<a href="play.html" style="color:#39ff14;margin:0 10px">Play</a>
+<a href="guide.html" style="color:#39ff14;margin:0 10px">Guide</a>
+<a href="beat-tips.html" style="color:#39ff14;margin:0 10px">Beat Tips</a>
+<a href="kits.html" style="color:#39ff14;margin:0 10px">Kits &amp; Sounds</a>
+<a href="faq.html" style="color:#39ff14;margin:0 10px">FAQ</a>
+<a href="about.html" style="color:#39ff14;margin:0 10px">About</a>
+<a href="updates.html" style="color:#39ff14;margin:0 10px">Updates</a>
+<a href="contact.html" style="color:#39ff14;margin:0 10px">Contact</a>
+<a href="privacy.html" style="color:#39ff14;margin:0 10px">Privacy</a>
+<a href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener" style="color:#f5c542;margin:0 10px">Support</a>
+</nav>
+</body>
+</html>

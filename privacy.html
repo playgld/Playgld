@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1945766560911302" crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Privacy Policy for G.L.D — Give Live &amp; Die, the free MPC-style beat maker in your browser. No account needed, and your music stays on your device."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23070707'/%3E%3Cpath d='M58 4 22 56h22l-8 40 42-56H54z' fill='%23f5c542'/%3E%3C/svg%3E" />
+    <title>Privacy Policy | G.L.D — Give Live &amp; Die</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --black: #060706;
+        --chassis: #101210;
+        --panel: #151715;
+        --panel-2: #1b1e1b;
+        --line: #2b302b;
+        --line-bright: #3d443d;
+        --green: #39ff6a;
+        --green-dim: #16b943;
+        --green-deep: #0a2e16;
+        --gold: #f5c542;
+        --gold-bright: #ffd968;
+        --gold-deep: #9a7414;
+        --text: #f2f4ef;
+        --muted: #b7bfb4;
+        --faint: #8a9488;
+        --radius: 18px;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        background:
+          linear-gradient(rgba(57, 255, 106, 0.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(57, 255, 106, 0.025) 1px, transparent 1px),
+          var(--black);
+        background-size: 44px 44px;
+        color: var(--text);
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap {
+        width: min(1160px, 100% - 40px);
+        margin-inline: auto;
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--green);
+        outline-offset: 3px;
+      }
+
+      /* ---------- LED rail ---------- */
+      .led-rail {
+        display: flex;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 16px 0 4px;
+      }
+      .led {
+        width: 9px;
+        height: 9px;
+        flex: none;
+        border-radius: 50%;
+        background: var(--green-deep);
+        box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.8);
+        animation: chase 2.4s ease-in-out infinite;
+        animation-delay: var(--d, 0s);
+      }
+      .led.gold { background: #3a2d08; animation-name: chase-gold; }
+      @keyframes chase {
+        0%, 100% { background: var(--green-deep); box-shadow: inset 0 0 2px rgba(0,0,0,.8); }
+        12% { background: var(--green); box-shadow: 0 0 10px rgba(57,255,106,.95), 0 0 3px rgba(57,255,106,1); }
+        30% { background: #123d1f; box-shadow: none; }
+      }
+      @keyframes chase-gold {
+        0%, 100% { background: #3a2d08; box-shadow: inset 0 0 2px rgba(0,0,0,.8); }
+        12% { background: var(--gold-bright); box-shadow: 0 0 10px rgba(245,197,66,.95), 0 0 3px rgba(245,197,66,1); }
+        30% { background: #4a3a0d; box-shadow: none; }
+      }
+
+      /* ---------- Site header ---------- */
+      .site-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px 28px;
+        padding: 22px 0 20px;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 52px;
+        color: var(--text);
+        text-decoration: none;
+      }
+      .bolt-badge {
+        flex: none;
+        width: 52px;
+        height: 52px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line-bright);
+        border-radius: 12px;
+        background: linear-gradient(160deg, #1e221e, #0c0e0c 65%);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 8px 20px rgba(0,0,0,.5);
+      }
+      .bolt-badge svg {
+        width: 58%;
+        height: 72%;
+        filter: drop-shadow(0 0 7px rgba(245, 197, 66, 0.65));
+      }
+      .brand-text { line-height: 1; }
+      .brand-text .gld {
+        display: block;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        color: var(--green);
+        text-shadow: 0 0 16px rgba(57, 255, 106, 0.35);
+      }
+      .brand-text .full {
+        display: block;
+        margin-top: 2px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+      }
+      nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 15px;
+        border-radius: 10px;
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+      }
+      nav a:hover { color: var(--text); background: rgba(255,255,255,.05); }
+      nav a.play-link { color: var(--gold-bright); }
+      nav a.play-link:hover { background: rgba(245,197,66,.1); }
+      nav a.support-link {
+        margin-left: 6px;
+        border: 1.5px solid var(--green-dim);
+        background: rgba(57, 255, 106, 0.07);
+        color: var(--green);
+      }
+      nav a.support-link:hover { background: rgba(57, 255, 106, 0.14); }
+
+      /* ---------- Page head ---------- */
+      .page-head {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: clamp(28px, 5vw, 64px);
+        align-items: center;
+        padding: clamp(40px, 6vw, 72px) 0 clamp(36px, 5vw, 56px);
+      }
+      .page-head > * { min-width: 0; }
+      h1 {
+        margin: 0;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: clamp(54px, 8vw, 86px);
+        font-weight: 700;
+        line-height: 0.95;
+        letter-spacing: 0.01em;
+      }
+      h1 .accent {
+        color: var(--green);
+        text-shadow: 0 0 22px rgba(57, 255, 106, 0.32);
+      }
+      .lede {
+        margin: 20px 0 0;
+        max-width: 35rem;
+        font-size: 19px;
+        color: var(--muted);
+      }
+      .lede strong { color: var(--text); font-weight: 600; }
+      .updated {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 4px 10px;
+        margin: 26px 0 0;
+        padding: 9px 15px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--panel);
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13.5px;
+        letter-spacing: 0.04em;
+        color: var(--faint);
+      }
+      .updated .date { color: var(--gold); }
+
+      /* LCD short version */
+      .lcd {
+        position: relative;
+        border: 1px solid var(--line-bright);
+        border-radius: 20px;
+        background: linear-gradient(165deg, #1d201d, var(--chassis) 45%, #0a0c0a);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.09), 0 24px 48px rgba(0,0,0,.55);
+        padding: clamp(20px, 3vw, 26px);
+      }
+      .lcd-screen {
+        border: 1px solid #000;
+        border-radius: 12px;
+        background: linear-gradient(180deg, #07240f, #04170a);
+        box-shadow: inset 0 2px 10px rgba(0,0,0,.85), inset 0 0 24px rgba(57,255,106,.08);
+        padding: 20px 22px;
+      }
+      .lcd-screen h2 {
+        margin: 0 0 14px;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--green);
+        text-shadow: 0 0 8px rgba(57,255,106,.7);
+      }
+      .lcd-screen ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .lcd-screen li {
+        position: relative;
+        padding: 7px 0 7px 24px;
+        font-size: 16.5px;
+        line-height: 1.45;
+        color: #d9f5df;
+      }
+      .lcd-screen li + li { border-top: 1px solid rgba(57,255,106,.14); }
+      .lcd-screen li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 16px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--green);
+        box-shadow: 0 0 8px rgba(57,255,106,.9);
+      }
+      .lcd-screen li.gold-dot::before {
+        background: var(--gold-bright);
+        box-shadow: 0 0 8px rgba(245,197,66,.9);
+      }
+
+      /* ---------- Policy layout ---------- */
+      .policy-layout {
+        display: grid;
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: clamp(32px, 5vw, 68px);
+        align-items: start;
+        padding-bottom: clamp(48px, 7vw, 76px);
+      }
+
+      .contents {
+        position: sticky;
+        top: 24px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--panel);
+        padding: 20px 14px 14px;
+      }
+      .contents h2 {
+        margin: 0 10px 12px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--gold);
+      }
+      .contents ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        counter-reset: contents;
+      }
+      .contents li { counter-increment: contents; }
+      .contents a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 44px;
+        padding: 7px 10px;
+        border-radius: 9px;
+        color: var(--muted);
+        font-size: 15.5px;
+        font-weight: 500;
+        line-height: 1.3;
+        text-decoration: none;
+      }
+      .contents a::before {
+        content: counter(contents);
+        flex: none;
+        width: 22px;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--green);
+      }
+      .contents a:hover { color: var(--text); background: rgba(57,255,106,.07); }
+
+      .policy { max-width: 760px; }
+      .policy section {
+        scroll-margin-top: 24px;
+        padding: 30px 0;
+        border-top: 1px solid var(--line);
+      }
+      .policy section:first-child { padding-top: 4px; border-top: none; }
+      .policy h2 {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        margin: 0 0 14px;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: clamp(30px, 4vw, 38px);
+        font-weight: 700;
+        letter-spacing: 0.025em;
+        line-height: 1.08;
+      }
+      .policy h2 .n {
+        flex: none;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--green);
+        text-shadow: 0 0 10px rgba(57,255,106,.6);
+      }
+      .policy section:nth-child(even) h2 .n {
+        color: var(--gold);
+        text-shadow: 0 0 10px rgba(245,197,66,.55);
+      }
+      .policy p { margin: 0 0 14px; color: var(--muted); }
+      .policy p:last-child { margin-bottom: 0; }
+      .policy strong { color: var(--text); font-weight: 600; }
+      .policy a {
+        color: var(--green);
+        font-weight: 600;
+        text-decoration-color: rgba(57,255,106,.45);
+        text-underline-offset: 3px;
+      }
+      .policy a:hover { text-decoration-color: var(--green); }
+      .policy ul {
+        margin: 4px 0 16px;
+        padding: 0;
+        list-style: none;
+      }
+      .policy li {
+        position: relative;
+        padding: 5px 0 5px 26px;
+        color: var(--muted);
+      }
+      .policy li::before {
+        content: "";
+        position: absolute;
+        left: 3px;
+        top: 16px;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--green-dim);
+        box-shadow: 0 0 7px rgba(57,255,106,.55);
+      }
+
+      .contact-box {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px 28px;
+        margin-top: 20px;
+        border: 1px solid var(--line-bright);
+        border-radius: var(--radius);
+        background: linear-gradient(165deg, #1a1e1a, var(--chassis) 55%);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.07);
+        padding: 22px 24px;
+      }
+      .contact-box p { margin: 0; max-width: 24rem; }
+      .support-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 54px;
+        padding: 11px 24px;
+        border-radius: 12px;
+        border: 1.5px solid var(--green-dim);
+        background: rgba(57, 255, 106, 0.07);
+        color: var(--green) !important;
+        font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        text-decoration: none !important;
+        box-shadow: 0 0 18px rgba(57,255,106,.12), inset 0 0 14px rgba(57,255,106,.06);
+      }
+      .support-btn:hover { background: rgba(57, 255, 106, 0.14); }
+      .support-btn svg { width: 19px; height: 19px; flex: none; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        padding: 28px 0 42px;
+        border-top: 1px solid var(--line);
+      }
+      .foot-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 8px;
+        margin: 0 0 18px -12px;
+      }
+      .foot-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        border-radius: 9px;
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 15.5px;
+        text-decoration: none;
+      }
+      .foot-links a:hover { color: var(--text); background: rgba(255,255,255,.05); }
+      .foot-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px 24px;
+        color: var(--faint);
+        font-size: 15px;
+      }
+      .foot-line .free { color: var(--muted); font-weight: 600; }
+      .foot-line .free .green { color: var(--green); }
+
+      /* ---------- Small screens ---------- */
+      @media (max-width: 900px) {
+        .page-head { grid-template-columns: minmax(0, 1fr); }
+        .policy-layout { grid-template-columns: minmax(0, 1fr); }
+        .contents { position: static; }
+        .contents ol {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 2px 10px;
+        }
+      }
+      @media (max-width: 640px) {
+        .wrap { width: calc(100% - 32px); }
+        .led-rail .led:nth-child(even) { display: none; }
+        .site-header { padding-top: 16px; }
+        nav { width: 100%; }
+        nav a { padding-inline: 12px; }
+        nav a.support-link { margin-left: 0; }
+        .contents ol { grid-template-columns: minmax(0, 1fr); }
+        .policy h2 { gap: 12px; }
+        .support-btn { width: 100%; justify-content: center; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .led { animation: none; background: #14532a; }
+        .led.gold { background: #5a460e; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="led-rail" aria-hidden="true">
+        <span class="led" style="--d:0s"></span>
+        <span class="led" style="--d:.1s"></span>
+        <span class="led" style="--d:.2s"></span>
+        <span class="led" style="--d:.3s"></span>
+        <span class="led gold" style="--d:.4s"></span>
+        <span class="led" style="--d:.5s"></span>
+        <span class="led" style="--d:.6s"></span>
+        <span class="led" style="--d:.7s"></span>
+        <span class="led" style="--d:.8s"></span>
+        <span class="led gold" style="--d:.9s"></span>
+        <span class="led" style="--d:1s"></span>
+        <span class="led" style="--d:1.1s"></span>
+        <span class="led" style="--d:1.2s"></span>
+        <span class="led" style="--d:1.3s"></span>
+        <span class="led gold" style="--d:1.4s"></span>
+        <span class="led" style="--d:1.5s"></span>
+        <span class="led" style="--d:1.6s"></span>
+        <span class="led" style="--d:1.7s"></span>
+        <span class="led" style="--d:1.8s"></span>
+        <span class="led gold" style="--d:1.9s"></span>
+        <span class="led" style="--d:2s"></span>
+        <span class="led" style="--d:2.1s"></span>
+        <span class="led" style="--d:2.2s"></span>
+        <span class="led" style="--d:2.3s"></span>
+      </div>
+
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="G.L.D — Give Live and Die, home">
+          <span class="bolt-badge" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none">
+              <path d="M58 2 20 57h23l-9 41 44-58H54z" fill="#f5c542" stroke="#39ff6a" stroke-width="3" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="gld">G.L.D</span>
+            <span class="full">Give Live &amp; Die</span>
+          </span>
+        </a>
+
+        <nav aria-label="Site">
+          <a href="index.html">Home</a>
+          <a class="play-link" href="play.html">Play</a>
+          <a href="about.html">About</a>
+          <a href="guide.html">Guide</a>
+          <a class="support-link" href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">Support</a>
+        </nav>
+      </header>
+
+      <main>
+        <div class="page-head">
+          <div>
+            <h1>Privacy <span class="accent">Policy</span></h1>
+            <p class="lede">
+              G.L.D is made for making beats, not collecting accounts.
+              <strong>You can play without signing in, and your music stays
+              on your own device</strong> unless you choose to export or
+              share it. This page explains the rest in plain words.
+            </p>
+            <p class="updated">
+              <span>LAST UPDATED</span>
+              <span class="date">December 17, 2026</span>
+            </p>
+          </div>
+
+          <div class="lcd">
+            <div class="lcd-screen">
+              <h2>The short version</h2>
+              <ul>
+                <li>No account or sign-in is needed to play.</li>
+                <li>Your settings and saved projects stay on your device.</li>
+                <li class="gold-dot">Ads may use cookies to serve and measure advertising.</li>
+                <li>Update emails are sent only if you choose to sign up.</li>
+                <li>Your email address is never sold.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="policy-layout">
+          <aside class="contents" aria-labelledby="contents-title">
+            <h2 id="contents-title">On this page</h2>
+            <ol>
+              <li><a href="#what-this-site-is">What this site is</a></li>
+              <li><a href="#on-your-device">What stays on your device</a></li>
+              <li><a href="#cookies-and-ads">Cookies and advertising</a></li>
+              <li><a href="#support-payments">Support payments</a></li>
+              <li><a href="#email-updates">Email updates</a></li>
+              <li><a href="#children">Children</a></li>
+              <li><a href="#changes">Changes to this policy</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ol>
+          </aside>
+
+          <div class="policy">
+            <section id="what-this-site-is" aria-labelledby="what-this-site-is-title">
+              <h2 id="what-this-site-is-title"><span class="n" aria-hidden="true">01</span> What this site is</h2>
+              <p>
+                <strong>G.L.D — Give Live &amp; Die</strong> is a free
+                MPC-style beat maker that runs in your web browser. You can
+                play the pads, build patterns, use effects, and export loops
+                you make.
+              </p>
+              <p>
+                <strong>No account is needed.</strong> The site does not ask
+                you to create a username or password just to play the
+                instrument.
+              </p>
+            </section>
+
+            <section id="on-your-device" aria-labelledby="on-your-device-title">
+              <h2 id="on-your-device-title"><span class="n" aria-hidden="true">02</span> What stays on your device</h2>
+              <p>
+                Some information is stored <strong>only on your own
+                device</strong> so the instrument can remember how you left
+                it. That can include:
+              </p>
+              <ul>
+                <li>Settings, such as whether Website edition is on or off.</li>
+                <li>Project files that you choose to save yourself.</li>
+                <li>Loops or other files that you choose to export.</li>
+              </ul>
+              <p>
+                Your music stays on your device unless you export it, upload
+                it somewhere else, or share it yourself. If you clear your
+                browser data, settings kept by the browser may be removed.
+                Files you saved to your device are under your control.
+              </p>
+            </section>
+
+            <section id="cookies-and-ads" aria-labelledby="cookies-and-ads-title">
+              <h2 id="cookies-and-ads-title"><span class="n" aria-hidden="true">03</span> Cookies and advertising</h2>
+              <p>
+                This site may show advertising. That can include
+                <strong>a short rewarded video before a loop export</strong>,
+                which helps keep G.L.D free to play.
+              </p>
+              <p>
+                Advertising partners, such as Google, may use cookies or
+                similar technology to serve ads, measure how ads perform,
+                and understand whether an ad was seen or completed. Cookies
+                are small files or identifiers stored by your browser. An ad
+                partner may also receive basic technical information from
+                your browser or device when an ad loads.
+              </p>
+              <p>
+                You can control ad personalisation in your
+                <strong>Google account settings</strong>. You can also block
+                or delete cookies in your browser settings, although ads and
+                some site features may not work as intended if you do.
+              </p>
+              <p>
+                Like most websites, the hosting provider may also keep
+                standard technical logs needed to deliver and protect the
+                site, such as the page requested, browser type, and time of
+                the visit.
+              </p>
+            </section>
+
+            <section id="support-payments" aria-labelledby="support-payments-title">
+              <h2 id="support-payments-title"><span class="n" aria-hidden="true">04</span> Support payments</h2>
+              <p>
+                If you choose to support G.L.D, the payment is handled by
+                <strong>Ko-fi and PayPal</strong>, not by this site. Their
+                own privacy policies and terms apply when you use their
+                services.
+              </p>
+              <p>
+                <strong>This site never sees or stores your card
+                details.</strong> Support is optional, and G.L.D remains free
+                to play whether you contribute or not.
+              </p>
+            </section>
+
+            <section id="email-updates" aria-labelledby="email-updates-title">
+              <h2 id="email-updates-title"><span class="n" aria-hidden="true">05</span> Email updates</h2>
+              <p>
+                You do not need to give an email address to play G.L.D.
+              </p>
+              <p>
+                If an update list is offered and you
+                <strong>choose to sign up</strong>, your email address will
+                be used only to send alerts about G.L.D updates, such as new
+                features, instruments, sounds, or important site news.
+              </p>
+              <ul>
+                <li>You can unsubscribe at any time.</li>
+                <li>Your email address will never be sold.</li>
+                <li>Signing up for updates is always your choice.</li>
+              </ul>
+            </section>
+
+            <section id="children" aria-labelledby="children-title">
+              <h2 id="children-title"><span class="n" aria-hidden="true">06</span> Children</h2>
+              <p>
+                G.L.D is a <strong>general-audience music tool</strong>. It
+                is not designed to collect personal information from
+                children, and no account is needed to play.
+              </p>
+              <p>
+                If a parent or guardian believes a child has signed up for
+                email updates without permission, they can use the contact
+                route below and ask for that address to be removed.
+              </p>
+            </section>
+
+            <section id="changes" aria-labelledby="changes-title">
+              <h2 id="changes-title"><span class="n" aria-hidden="true">07</span> Changes to this policy</h2>
+              <p>
+                This policy may change as G.L.D grows — for example, if new
+                features, advertising, downloads, or update tools are added.
+              </p>
+              <p>
+                When it changes, the updated version will be posted on this
+                page and the “last updated” date at the top will be changed.
+              </p>
+            </section>
+
+            <section id="contact" aria-labelledby="contact-title">
+              <h2 id="contact-title"><span class="n" aria-hidden="true">08</span> Contact</h2>
+              <p>
+                Questions about this Privacy Policy can be sent through the
+                G.L.D support page.
+              </p>
+              <div class="contact-box">
+                <p>Use the support page for privacy questions, email-removal requests, or help with G.L.D.</p>
+                <a class="support-btn" href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                  </svg>
+                  Support page
+                </a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="foot-links">
+          <a href="index.html">Home</a>
+          <a href="play.html">Play</a>
+          <a href="about.html">About</a>
+          <a href="guide.html">Guide</a>
+          <a href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener noreferrer">Support</a>
+        </div>
+        <div class="foot-line">
+          <span class="free"><span class="green">G.L.D</span> is free to play.</span>
+          <span>Give Live &amp; Die — MPC Beat Maker</span>
+        </div>
+      </footer>
+    </div>
+  <nav aria-label="Site" style="text-align:center;padding:18px 10px;font-family:sans-serif;font-size:14px;background:#070707;border-top:1px solid #2a2a2a;line-height:2">
+<a href="index.html" style="color:#39ff14;margin:0 10px">Home</a>
+<a href="play.html" style="color:#39ff14;margin:0 10px">Play</a>
+<a href="guide.html" style="color:#39ff14;margin:0 10px">Guide</a>
+<a href="beat-tips.html" style="color:#39ff14;margin:0 10px">Beat Tips</a>
+<a href="kits.html" style="color:#39ff14;margin:0 10px">Kits &amp; Sounds</a>
+<a href="faq.html" style="color:#39ff14;margin:0 10px">FAQ</a>
+<a href="about.html" style="color:#39ff14;margin:0 10px">About</a>
+<a href="updates.html" style="color:#39ff14;margin:0 10px">Updates</a>
+<a href="contact.html" style="color:#39ff14;margin:0 10px">Contact</a>
+<a href="privacy.html" style="color:#39ff14;margin:0 10px">Privacy</a>
+<a href="https://ko-fi.com/giveliveanddie" target="_blank" rel="noopener" style="color:#f5c542;margin:0 10px">Support</a>
+</nav>
+</body>
+</html>
